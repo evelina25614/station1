@@ -10,7 +10,7 @@ def start_game():
 
         # Quit option
         if choice.lower() == "q":
-            print("\nThanks for playing! Goodbye 👋")
+            print("\nThanks for playing!")
             break
 
         elif choice == "1":
